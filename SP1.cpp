@@ -1,9 +1,4 @@
-#include <cmath>
-#include <cstdio>
-#include <vector>
-#include <iostream>
-#include <algorithm>
-#include <string>
+
 
 //  https://www.geeksforgeeks.org/how-to-remove-an-element-from-vector-in-cpp/
 
